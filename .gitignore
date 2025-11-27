@@ -1,0 +1,18 @@
+# Virtual environment
+aircanvas310/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Windows metadata
+desktop.ini
